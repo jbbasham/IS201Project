@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.common {
+    border: none;
+    background-color: rgb(221, 218, 218);
+    position: absolute;
+    color: rgb(0, 0, 0);
+}
+.header {
+    background-color: rgb(35, 35, 108);
+    color: white;
+    height: 100px;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    position: fixed;
+    z-index: 5;
+    text-align: center;
+    padding-bottom: 5px; 
+    
+}
+.rightmenu {
+    top: 105px;
+    left: 1px;
+    width: 160px;
+   bottom: 0px;
+    position:fixed;
+    z-index: 4;
+    border-right: solid rgb(35, 35, 108) 4px;
+    color: rgb(35, 35, 108);
+}
+
+.mainbody {
+    background-color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    bottom: 0px;
+    top: 105px;
+    left: 166px;
+    right: 0px;
+     position: absolute;
+     z-index: 2;
+     overflow-y: scroll;
+}
+
+
+ul {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large  ;
+}

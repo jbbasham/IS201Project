@@ -1,0 +1,45 @@
+.headerformat {
+    text-align: center;
+    text-decoration: underline;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(35, 35, 108);
+    font-size: 20px;
+    
+}
+
+a:hover { 
+ color: rgb(77, 75, 75);
+}
+
+
+.rightmenuText {
+    text-align: center;
+}
+
+.line {
+    border: 2px solid rgb(35, 35, 108);
+}
+
+.subtitleformat {
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 18px;
+}
+.subheaderformat {
+    font-weight: bold;
+}
+
+.button {
+    border: 2px black solid;
+    color: rgb(0, 0, 0);
+}
+.buttons {
+    border: 2px black solid;
+    color: rgb(0, 0, 0);
+}
+.mainline {
+    border: rgb(0, 0, 0) 2px solid;
+}
